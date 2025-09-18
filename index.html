@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Narayan Sharma | CleanRide – AI Fleet Pollution Monitoring" />
+  <title>Narayan Sharma — CleanRide</title>
+  <style>
+    :root {
+      --bg: #f9fafb;
+      --card: #fff;
+      --accent: #1e3a8a;
+      --accent-2: #facc15;
+      --radius: 10px;
+      --max-width: 1200px;
+    }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: var(--accent);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-wrap {
+      max-width: var(--max-width);
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      padding: 1rem;
+      align-items: center;
+    }
+    .site-title { margin: 0; font-size: 1.4rem; }
+    nav ul { list-style: none; display: flex; gap: 1rem; margin: 0; padding: 0; }
+    nav ul a { color: #fff; text-decoration: none; font-weight: bold; }
+    nav ul a:hover { color: var(--accent-2); }
+    #menu-toggle { display: none; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(rgba(30,58,138,0.7),rgba(30,58,138,0.7)), url("https://images.unsplash.com/photo-1493238792000-8113da705763?w=1600&auto=format");
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      padding: 4rem 2rem;
+      color: #fff;
+    }
+    .hero h2 { font-size: 2rem; margin: 0 0 .5rem; }
+    .hero p { max-width: 700px; margin: auto; }
+    .cta { display: inline-block; margin-top: 1rem; padding: .6rem 1.2rem; background: var(--accent-2); color: #111; border-radius: var(--radius); text-decoration: none; font-weight: bold; }
+
+    /* Sections */
+    main { max-width: var(--max-width); margin: auto; padding: 2rem 1rem; }
+    section { margin-bottom: 3rem; }
+    section h3 { color: var(--accent); margin-bottom: 1rem; }
+
+    /* Grid & Cards */
+    .grid { display: grid; gap: 1.2rem; }
+    .cards-grid { grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); }
+    .card {
+      background: var(--card);
+      padding: 1.2rem;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform .3s, box-shadow .3s;
+    }
+    .card:hover { transform: translateY(-6px); box-shadow: 0 8px 16px rgba(0,0,0,0.2); }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    @media(max-width:768px){ .contact-grid{grid-template-columns:1fr;} }
+    form label { display:block; margin:.5rem 0 .2rem; font-weight:bold; }
+    form input, form textarea { width:100%; padding:.6rem; border-radius:var(--radius); border:1px solid #ccc; }
+    .btn { background: var(--accent); color: #fff; border: none; padding: .6rem 1rem; border-radius: var(--radius); margin-top: .8rem; cursor: pointer; }
+    .btn:hover { background:#162f6a; }
+    .form-msg { margin-top: .5rem; font-size: .9rem; color: green; }
+
+    /* Footer */
+    footer { background: var(--accent); color:#fff; text-align:center; padding:1rem; }
+    footer a { color: var(--accent-2); text-decoration: none; }
+
+    /* Reveal Animation */
+    .reveal { opacity:0; transform:translateY(20px); transition:all .7s ease; }
+    .reveal.active { opacity:1; transform:translateY(0); }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="nav-wrap">
+      <h1 class="site-title">Narayan Sharma</h1>
+      <nav>
+        <button id="menu-toggle">☰</button>
+        <ul id="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#value">Value</a></li>
+          <li><a href="#market">Market</a></li>
+          <li><a href="#revenue">Revenue</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#vision">Vision</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Cleaner Fleets. Healthier Cities.</h2>
+    <p>AI-powered fleet pollution monitoring with IoT devices, real-time insights, and predictive analytics.</p>
+    <a href="#contact" class="cta">Contact Me</a>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <section id="about" class="reveal">
+      <h3>The Silent Threat: Urban Air Pollution</h3>
+      <p>Urban centers face a critical challenge: heavy vehicles are major contributors to pollution, impacting health and the environment. Outdated systems fail to provide real-time monitoring.</p>
+    </section>
+
+    <section id="services" class="reveal">
+      <h3>Our Smart Solution</h3>
+      <div class="grid cards-grid">
+        <div class="card"><h4>Integrated IoT Device</h4><p>Compact, plug-and-play, collects crucial data.</p></div>
+        <div class="card"><h4>Real-Time Monitoring</h4><p>Tracks emissions, fuel use, and driving behavior live.</p></div>
+        <div class="card"><h4>Instant Alerts</h4><p>Sends notifications for deviations and risks.</p></div>
+        <div class="card"><h4>Predictive Analytics</h4><p>AI forecasts pollution risks and maintenance needs.</p></div>
+      </div>
+    </section>
+
+    <section id="features" class="reveal">
+      <h3>Power-Packed Features</h3>
+      <div class="grid cards-grid">
+        <div class="card"><h4>Emission Tracking</h4><p>CO₂, NOx, PM2.5 live monitoring.</p></div>
+        <div class="card"><h4>Fuel & Engine Insights</h4><p>Consumption and health metrics.</p></div>
+        <div class="card"><h4>Driver Analytics</h4><p>Idling, speeding, harsh braking patterns.</p></div>
+        <div class="card"><h4>Cloud Dashboards</h4><p>User-friendly for managers and authorities.</p></div>
+      </div>
+    </section>
+
+    <section id="value" class="reveal">
+      <h3>Why It Matters</h3>
+      <div class="grid cards-grid">
+        <div class="card"><h4>Fleet Operators</h4><p>Save 10–15% fuel, avoid fines, build eco-brand.</p></div>
+        <div class="card"><h4>Governments & Cities</h4><p>Get real-time insights and enforce compliance.</p></div>
+        <div class="card"><h4>Society</h4><p>Cleaner air, healthier living, lower footprint.</p></div>
+      </div>
+    </section>
+
+    <section id="market" class="reveal">
+      <h3>The Market Goldmine</h3>
+      <p>Target: logistics, ride-sharing, buses, government fleets. Even 1% of India’s commercial fleet = ₹250+ Crore opportunity.</p>
+    </section>
+
+    <section id="revenue" class="reveal">
+      <h3>Revenue Streams</h3>
+      <div class="grid cards-grid">
+        <div class="card"><h4>Hardware Sales</h4><p>Devices sold at margin-friendly rates.</p></div>
+        <div class="card"><h4>SaaS Subscription</h4><p>₹300–₹500/month per vehicle.</p></div>
+        <div class="card"><h4>B2G Licensing</h4><p>Dashboards for government bodies.</p></div>
+        <div class="card"><h4>Green Certification</h4><p>Premium eco-badges for compliant fleets.</p></div>
+      </div>
+    </section>
+
+    <section id="impact" class="reveal">
+      <h3>Tangible Impact</h3>
+      <div class="grid cards-grid">
+        <div class="card"><h4>20–30% Emission Reduction</h4></div>
+        <div class="card"><h4>10–15% Fuel Savings</h4></div>
+        <div class="card"><h4>100% Smart City Contribution</h4></div>
+      </div>
+    </section>
+
+    <section id="vision" class="reveal">
+      <h3>Our Vision</h3>
+      <p>Set the global benchmark in AI-driven fleet monitoring and build sustainable, smarter cities worldwide.</p>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h3>Contact Me</h3>
+      <div class="contact-grid">
+        <div class="card">
+          <h4>Details</h4>
+          <p>Email: <a href="mailto:narayansharma8503@gmail.com">narayansharma8503@gmail.com</a></p>
+          <p>Email: <a href="mailto:kbpro285@gmail.com">kbpro285@gmail.com</a></p>
+          <p>Phone: <a href="tel:+919829659238">+91 98296 59238</a></p>
+          <p>Phone: <a href="tel:+919358120205">+91 93581 20205</a></p>
+        </div>
+        <form class="card" id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" required></textarea>
+
+          <button class="btn" type="submit">Send</button>
+          <p id="formMsg" class="form-msg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="year"></span> Narayan Sharma — CleanRide</p>
+    <p><a href="#">LinkedIn</a> | <a href="#">Twitter</a> | <a href="#">GitHub</a></p>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const reveals=document.querySelectorAll(".reveal");
+    window.addEventListener("scroll",()=>{reveals.forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight-80){el.classList.add("active");}});});
+
+    // Contact form simulation
+    const form=document.getElementById("contactForm"),formMsg=document.getElementById("formMsg");
+    if(form){form.addEventListener("submit",e=>{e.preventDefault();formMsg.textContent="Sending...";setTimeout(()=>{formMsg.textContent="Thank you! Your message has been sent.";form.reset();},800);});}
+
+    // Footer year
+    document.getElementById("year").textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
